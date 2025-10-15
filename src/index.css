@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* High-contrast, readable defaults */
+:root {
+  color-scheme: light dark;
+}
+
+html:focus-within {
+  scroll-behavior: smooth;
+}
+
+body { @apply text-zinc-900 antialiased; }
+
+.tooltip { @apply text-sm text-zinc-800 bg-zinc-100 border border-zinc-300 rounded px-2 py-1; }
+
+kbd { @apply rounded border border-zinc-300 bg-zinc-100 px-1 py-0.5 text-xs font-mono; }
